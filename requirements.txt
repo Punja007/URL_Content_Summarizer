@@ -1,0 +1,9 @@
+Langchain
+Langchain_community
+Langchain_core
+Langchain_text_splitters
+Langchain_groq
+ipykernel
+validators
+unstructured
+youtune
